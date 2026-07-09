@@ -1,0 +1,448 @@
+{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f7fb;
+    color:#333;
+    line-height:1.8;
+}
+
+
+
+header{
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+    color:white;
+    text-align:center;
+    padding:35px 20px;
+    position:sticky;
+    top:0;
+    z-index:999;
+    box-shadow:0 4px 15px rgba(0,0,0,.2);
+}
+
+header h1{
+    font-size:32px;
+    margin-bottom:20px;
+    letter-spacing:1px;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#FFD700;
+}
+
+
+
+section{
+    padding:70px 10%;
+}
+
+section h2{
+    text-align:center;
+    font-size:35px;
+    color:#1e3a8a;
+    margin-bottom:25px;
+    position:relative;
+}
+
+section h2::after{
+    content:"";
+    width:90px;
+    height:4px;
+    background:#FFD700;
+    display:block;
+    margin:10px auto;
+    border-radius:10px;
+}
+
+section p{
+    text-align:center;
+    font-size:17px;
+}
+
+
+
+#Home{
+    min-height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(rgba(15,23,42,.85),rgba(15,23,42,.85)),
+    url("../aset/Gambar/westlife1.jpg");
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+#Home h2{
+    color:white;
+    font-size:45px;
+}
+
+#Home h2::after{
+    background:#FFD700;
+}
+
+#Home p{
+    max-width:750px;
+}
+
+.btn{
+    margin-top:25px;
+    display:inline-block;
+    padding:13px 30px;
+    background:#FFD700;
+    color:#222;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:white;
+    transform:translateY(-3px);
+}
+
+
+
+.profile-container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.profile-photo img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    object-fit:cover;
+    border:8px solid white;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+    transition:.4s;
+}
+
+.profile-photo img:hover{
+    transform:scale(1.08);
+}
+
+#Profile h3{
+    margin-top:20px;
+    font-size:28px;
+    color:#1e3a8a;
+}
+
+#Profile p{
+    margin-top:20px;
+    max-width:850px;
+}
+
+
+
+#Galery ul{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+    margin-top:40px;
+    list-style:none;
+}
+
+.foto-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    transition:.4s;
+}
+
+.foto-card:hover{
+    transform:translateY(-10px);
+}
+
+.foto-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.foto-card figcaption{
+    padding:20px;
+    text-align:justify;
+}
+
+.caption1,
+.caption2,
+.caption3,
+.caption4{
+    display:block;
+    background:#1e3a8a;
+    color:white;
+    padding:10px;
+    text-align:center;
+    font-weight:bold;
+}
+
+
+
+#Video ul{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+    list-style:none;
+    margin-top:30px;
+}
+
+video{
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+
+
+.guestbook{
+    max-width:700px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+
+.form-group{
+    margin-bottom:20px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.form-group input,
+.form-group textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+    outline:none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+    border:2px solid #1e3a8a;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    background:#1e3a8a;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#FFD700;
+    color:black;
+}
+
+
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+}
+
+footer a{
+    color:#FFD700;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+footer a:hover{
+    color:white;
+}
+
+
+
+@media(max-width:768px){
+
+header h1{
+    font-size:24px;
+}
+
+nav ul{
+    flex-direction:column;
+    gap:15px;
+}
+
+section{
+    padding:50px 20px;
+}
+
+#Home h2{
+    font-size:35px;
+}
+
+.profile-photo img{
+    width:180px;
+    height:180px;
+}
+
+}
+.profile-photo img{
+
+    width:180px;
+    height:180px;
+    object-fit:cover;
+
+    border-radius:25px;
+
+    background:white;
+    padding:12px;
+
+    border:5px solid white;
+
+    box-shadow:
+        0 10px 20px rgba(0,0,0,.2);
+
+    transform:rotate(-3deg);
+
+    transition:.4s;
+}
+
+.profile-photo img:hover{
+
+    transform:rotate(0deg) scale(1.05);
+
+}
+.profile-photo img{
+    width:260px;
+    height:260px;
+    object-fit:cover;
+    border-radius:50%;
+
+    border:8px solid white;
+
+    box-shadow:
+        0 0 0 6px #38bdf8,
+        0 0 0 12px #facc15,
+        0 15px 35px rgba(0,0,0,.25);
+
+    transition:.4s;
+}
+
+.profile-photo img:hover{
+    transform:scale(1.05);
+}
+.profile-container{
+    max-width:900px;
+    margin:auto;
+    padding:45px;
+    background:white;
+    border-radius:25px;
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+#Video{
+    padding:70px 20px;
+    background:#f8fafc;
+}
+
+.video-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-start;
+
+    gap:40px;
+
+    flex-wrap:wrap;
+
+    margin-top:40px;
+
+}
+
+.video-card{
+
+    width:420px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+    transition:.4s;
+
+}
+
+.video-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.video-card h3{
+
+    color:#1e3a8a;
+
+    margin-bottom:15px;
+
+}
+
+.video-card p{
+
+    margin-bottom:20px;
+
+    line-height:1.8;
+
+    text-align:center;
+
+}
+
+.video-card video{
+
+    width:100%;
+
+    border-radius:15px;
+
+    border:5px solid #38bdf8;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+}
